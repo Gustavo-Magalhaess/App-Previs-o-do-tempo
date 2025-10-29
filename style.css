@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    height: 100vh; /* Altura total da janela de visualização */
+    width: 100vw; /* Largura total da janela de visualização */
+    display: flex; /* Usando flexbox para centralizar o conteúdo */
+    align-items: center; /* Alinhamento vertical */
+    justify-content: center; /* Alinhamento horizontal */
+   background-color: #025159;
+}
+
+.box-1{
+    background-color: #3F858C;
+    opacity: 0.8; /* Opacidade para dar um efeito de transparência */
+    padding: 20px;
+    border-radius: 25px;
+    width: 95%;
+    max-width: 450px;
+}
+
+.input-cidade{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 20px;
+    background-color: #7AB8BF;
+    color: #7AB8BF;
+    width: calc(100% - 100px); /* Largura total menos o espaço para o botão */
+}
+
+.icone-busca{
+    width: 24px;
+}
+
+.botao-buscar{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: #7AB8BF;
+    float: right; /* Alinha o botão à direita */
+}
+
+.box-2{ 
+    margin-top: 30px;
+}
+
+.sub-titulo{
+    color: #C4EEF2;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.temp{
+    font-size: 20px;
+    color: #C4EEF2;
+    margin-top: 20px;
+}
+
+.box-3{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.text-previsao{
+    color: #C4EEF2;
+    margin-left: 20px;
+    text-transform: capitalize; /* Capitaliza a primeira letra de cada palavra */
+
+}
+
+.umidade{
+    color: #C4EEF2;
+     margin-top: 20px;
+}
+
+.img-previsao{
+    width: 20px;
+}
